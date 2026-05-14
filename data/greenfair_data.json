@@ -1,0 +1,267 @@
+{
+  "updatedAt": "2026-05-14",
+  "regression": {
+    "trainSize": 224,
+    "testSize": 56,
+    "mae": 0,
+    "rmse": 0,
+    "r2": 1,
+    "coefficients": [
+      {
+        "label": "Environnement",
+        "value": 40
+      },
+      {
+        "label": "Social",
+        "value": 35
+      },
+      {
+        "label": "Economie",
+        "value": 25
+      }
+    ]
+  },
+  "clustering": {
+    "bestK": 2,
+    "silhouette": 0.4503,
+    "daviesBouldin": 0.7163,
+    "clusters": {
+      "0": {
+        "label": "Transition fragile",
+        "score": 48.25,
+        "env": 45.94,
+        "social": 55.08,
+        "eco": 42.37
+      },
+      "1": {
+        "label": "Performance forte",
+        "score": 66.22,
+        "env": 62.22,
+        "social": 80.08,
+        "eco": 53.21
+      }
+    }
+  },
+  "countries": [
+    {
+      "name": "Bangladesh",
+      "profile": {
+        "env": 45.567,
+        "social": 50.914,
+        "eco": 40.144,
+        "score": 46.083
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 48.2,
+        "year": 2030,
+        "score": 47.9,
+        "variation": -0.3,
+        "env": 45.567,
+        "social": 50.914,
+        "eco": 40.144,
+        "level": "Transition fragile",
+        "priority": "Economique"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Brazil",
+      "profile": {
+        "env": 70.475,
+        "social": 80.501,
+        "eco": 44.467,
+        "score": 67.482
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 72.27,
+        "year": 2030,
+        "score": 71.98,
+        "variation": -0.29,
+        "env": 70.475,
+        "social": 80.501,
+        "eco": 44.467,
+        "level": "Leader durable",
+        "priority": "Economique"
+      },
+      "cluster": 1
+    },
+    {
+      "name": "Egypt, Arab Rep.",
+      "profile": {
+        "env": 19.811,
+        "social": 59.854,
+        "eco": 35.988,
+        "score": 37.87
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 38.29,
+        "year": 2030,
+        "score": 38.59,
+        "variation": 0.29,
+        "env": 19.811,
+        "social": 59.854,
+        "eco": 35.988,
+        "level": "Priorite critique",
+        "priority": "Environnement"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Ethiopia",
+      "profile": {
+        "env": 71.424,
+        "social": 46.927,
+        "eco": 32.632,
+        "score": 53.152
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 55.64,
+        "year": 2030,
+        "score": 55.35,
+        "variation": -0.29,
+        "env": 71.424,
+        "social": 46.927,
+        "eco": 32.632,
+        "level": "Potentiel solide",
+        "priority": "Economique"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "India",
+      "profile": {
+        "env": 38.972,
+        "social": 54.381,
+        "eco": 45.969,
+        "score": 46.114
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 47.52,
+        "year": 2030,
+        "score": 48.09,
+        "variation": 0.57,
+        "env": 38.972,
+        "social": 54.381,
+        "eco": 45.969,
+        "level": "Transition fragile",
+        "priority": "Environnement"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Kenya",
+      "profile": {
+        "env": 62.644,
+        "social": 56.785,
+        "eco": 34.081,
+        "score": 53.453
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 56.48,
+        "year": 2030,
+        "score": 55.36,
+        "variation": -1.12,
+        "env": 62.644,
+        "social": 56.785,
+        "eco": 34.081,
+        "level": "Potentiel solide",
+        "priority": "Economique"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Morocco",
+      "profile": {
+        "env": 41.106,
+        "social": 58.351,
+        "eco": 53.226,
+        "score": 50.172
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 54.71,
+        "year": 2030,
+        "score": 54.98,
+        "variation": 0.28,
+        "env": 41.106,
+        "social": 58.351,
+        "eco": 53.226,
+        "level": "Transition fragile",
+        "priority": "Environnement"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Senegal",
+      "profile": {
+        "env": 55.876,
+        "social": 48.745,
+        "eco": 44.348,
+        "score": 50.498
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 53.15,
+        "year": 2030,
+        "score": 52.65,
+        "variation": -0.5,
+        "env": 55.876,
+        "social": 48.745,
+        "eco": 44.348,
+        "level": "Transition fragile",
+        "priority": "Economique"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Tunisia",
+      "profile": {
+        "env": 32.095,
+        "social": 64.676,
+        "eco": 52.61,
+        "score": 48.627
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 51.12,
+        "year": 2030,
+        "score": 51.27,
+        "variation": 0.15,
+        "env": 32.095,
+        "social": 64.676,
+        "eco": 52.61,
+        "level": "Transition fragile",
+        "priority": "Environnement"
+      },
+      "cluster": 0
+    },
+    {
+      "name": "Viet Nam",
+      "profile": {
+        "env": 53.973,
+        "social": 79.662,
+        "eco": 61.958,
+        "score": 64.96
+      },
+      "prediction": {
+        "referenceYear": 2025,
+        "referenceScore": 64.3,
+        "year": 2030,
+        "score": 63.64,
+        "variation": -0.66,
+        "env": 53.973,
+        "social": 79.662,
+        "eco": 61.958,
+        "level": "Potentiel solide",
+        "priority": "Environnement"
+      },
+      "cluster": 1
+    }
+  ]
+}

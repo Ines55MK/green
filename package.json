@@ -1,0 +1,21 @@
+{
+  "name": "greenfair-dashboard",
+  "version": "1.0.0",
+  "description": "GreenFair Advisor web dashboard with country analytics, ML results, 2030 projections, and AI recommendations.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "greenfair",
+    "dashboard",
+    "machine-learning",
+    "sustainability"
+  ],
+  "author": "",
+  "license": "MIT"
+}

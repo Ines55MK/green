@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GreenFair Advisor Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">GF</div>
+          <div>
+            <h1>GreenFair Advisor</h1>
+            <p>Dashboard strategique par pays</p>
+          </div>
+        </div>
+
+        <label class="field">
+          <span>Pays analyse</span>
+          <select id="countrySelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Horizon de projection</span>
+          <input id="targetYearInput" type="number" min="2024" max="2050" step="1" value="2030">
+        </label>
+
+        <div class="side-panel">
+          <h2>Modele 1</h2>
+          <p>Regression lineaire 80% training / 20% test.</p>
+          <div class="metric-line"><span>R2</span><strong>1.0000</strong></div>
+          <div class="metric-line"><span>MAE</span><strong>0.0000</strong></div>
+          <div class="metric-line"><span>RMSE</span><strong>0.0000</strong></div>
+        </div>
+
+        <div class="side-panel">
+          <h2>Modele 2</h2>
+          <p>K-Means clustering sur les profils pays.</p>
+          <div class="metric-line"><span>k retenu</span><strong>2</strong></div>
+          <div class="metric-line"><span>Silhouette</span><strong>0.4503</strong></div>
+        </div>
+
+        <button class="ghost-button" id="printButton" type="button">Imprimer le rapport</button>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Analyse client automatique</p>
+            <h2 id="countryTitle">Tunisia</h2>
+          </div>
+          <div class="status-pill" id="levelPill">Transition fragile</div>
+        </header>
+
+        <section class="kpi-grid" aria-label="Indicateurs principaux">
+          <article class="kpi-card">
+            <span>Score moyen</span>
+            <strong id="currentScore">47.01</strong>
+            <p>Profil GreenFair historique</p>
+          </article>
+          <article class="kpi-card">
+            <span id="projectionLabel">Projection 2030</span>
+            <strong id="predictedScore">43.51</strong>
+            <p id="variationText">+2.80 points</p>
+          </article>
+          <article class="kpi-card">
+            <span>Pilier prioritaire</span>
+            <strong id="priorityText">Environnement</strong>
+            <p>Levier strategique principal</p>
+          </article>
+          <article class="kpi-card">
+            <span>Cluster</span>
+            <strong id="clusterText">0</strong>
+            <p id="clusterDesc">Transition fragile</p>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel wide">
+            <div class="panel-header">
+              <div>
+                <h3>Profil des piliers</h3>
+                <p>Comparaison entre le profil moyen et la projection choisie.</p>
+              </div>
+            </div>
+            <div id="pillarChart" class="chart bars"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3 id="positionTitle">Position 2030</h3>
+                <p>Score de reference vs projection.</p>
+              </div>
+            </div>
+            <div id="scoreGauge" class="gauge"></div>
+          </article>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <h3 id="trajectoryTitle">Trajectoire dynamique</h3>
+              <p>Le graphique se recalcule automatiquement selon le pays et l'horizon choisis.</p>
+            </div>
+          </div>
+          <div id="trajectoryChart" class="line-chart"></div>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Regression lineaire</h3>
+                <p>Validation de la formule GreenFair Score.</p>
+              </div>
+            </div>
+            <div id="coeffChart" class="chart"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Clustering pays</h3>
+                <p>Groupes de pays selon leur profil moyen.</p>
+              </div>
+            </div>
+            <div id="clusterChart" class="cluster-map"></div>
+          </article>
+        </section>
+
+        <section class="panel recommendation-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Recommandation IA automatique</h3>
+              <p id="recommendationSource">Elle se regenere a chaque changement de pays ou d'horizon.</p>
+            </div>
+            <button class="primary-button" id="refreshRecommendation" type="button">Actualiser maintenant</button>
+          </div>
+          <pre id="recommendationText" class="recommendation-text">Chargement...</pre>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
